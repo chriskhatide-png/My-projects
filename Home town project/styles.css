@@ -1,0 +1,67 @@
+body {
+    margin:auto;
+      font-family: "Lato", sans-serif;
+    margin: 20px;
+    text-align: center;
+    background:linear-gradient(#1d3557,#457b9d)
+}
+
+.hero{
+    background-image: url("/images/town.jpg");
+    background-size: cover;
+    object-fit: fill;
+    width:100%;
+    height:300px;
+    border-radius: 20px;
+    color: #e63964;
+    text-align:center;
+    margin: 0;
+    padding: 2px;
+    box-shadow: 2px 2px 5px grey;
+    text-shadow: 2px 2px 4px #000000;
+    margin-bottom: -20px;
+}
+.content{display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:auto;
+    height:400px;
+}
+#street-view, #murchison-street, #canon{
+    width: 150px;
+    border-radius:50px;
+    padding:2px;
+    box-shadow: 2px 2px 5px grey;
+}
+#tour-guide{
+    width:100px;
+}
+.guide{
+    margin: -10px auto 10px auto;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    width:300px;
+    background-color: #a8dadc;
+    padding: 2px;
+    box-shadow: 2px 2px 5px grey;
+    border-radius: 10px;
+}
+
+
+#canon:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+#murchison-street:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+#street-view:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+.guide:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
